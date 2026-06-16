@@ -1,0 +1,31 @@
+{
+  "name": "markdown-anything",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Convert websites, images, and short videos to AI-ready markdown prompts via OpenRouter Nemotron Omni.",
+  "scripts": {
+    "dev": "wxt",
+    "build": "wxt build",
+    "zip": "wxt zip",
+    "compile": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@mozilla/readability": "^0.6.0",
+    "mammoth": "^1.12.0",
+    "pdfjs-dist": "^6.0.227",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "turndown": "^7.2.0"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.0.320",
+    "@types/react": "^19.1.2",
+    "@types/react-dom": "^19.1.2",
+    "@types/turndown": "^5.0.6",
+    "@vitejs/plugin-react": "^4.4.1",
+    "@wxt-dev/module-react": "^1.2.2",
+    "typescript": "^5.8.3",
+    "wxt": "^0.20.0"
+  }
+}

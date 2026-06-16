@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <rect width="128" height="128" rx="24" fill="#6C8CFF"/>
+  <path d="M32 36h64v8H32V36zm0 20h48v8H32v-8zm0 20h56v8H32v-8zm0 20h40v8H32v-8z" fill="#fff"/>
+  <text x="64" y="118" text-anchor="middle" fill="#fff" font-family="system-ui" font-size="14" font-weight="700">MD</text>
+</svg>

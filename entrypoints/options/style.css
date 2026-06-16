@@ -1,0 +1,69 @@
+@import "../../src/ui/glass-theme.css";
+@import "../../src/ui/settings-form.css";
+
+body {
+  padding: 40px 48px 48px;
+  max-width: 600px;
+  min-height: 100vh;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.options-header {
+  padding-bottom: 4px;
+}
+
+.options-header h1 {
+  margin: 0 0 8px;
+  font-size: 26px;
+  font-weight: 650;
+  letter-spacing: -0.03em;
+}
+
+.settings-form {
+  gap: 20px;
+}
+
+.settings-form .hint {
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+.settings-form .card {
+  border-radius: var(--radius-xl);
+  padding: 20px 22px;
+}
+
+.settings-form label {
+  margin-bottom: 18px;
+}
+
+.settings-form label span {
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+.settings-form input[type="text"],
+.settings-form input[type="password"],
+.settings-form input[type="number"] {
+  padding: 11px 14px;
+  font-size: 14px;
+}
+
+.settings-form .checkbox-row {
+  font-size: 13px;
+}
+
+.settings-form .row button {
+  padding: 11px 20px;
+  font-size: 14px;
+}
+
+.settings-form .form-status {
+  font-size: 13px;
+  padding: 10px 14px;
+}

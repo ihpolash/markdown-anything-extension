@@ -1,0 +1,177 @@
+.settings-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.settings-form .hint {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.45;
+  color: var(--text-secondary);
+}
+
+.settings-form .hint a {
+  font-weight: 500;
+}
+
+.settings-form.compact .hint {
+  font-size: 11px;
+}
+
+.settings-form .card {
+  border-radius: var(--radius-lg);
+  padding: 14px 14px;
+}
+
+.settings-form.compact .card {
+  padding: 12px;
+}
+
+.settings-form .card-title {
+  margin: 0 0 12px;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.settings-form label {
+  display: block;
+  margin-bottom: 14px;
+}
+
+.settings-form label:last-of-type {
+  margin-bottom: 0;
+}
+
+.settings-form.compact label {
+  margin-bottom: 12px;
+}
+
+.settings-form label span {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text);
+}
+
+.settings-form.compact label span {
+  font-size: 11px;
+}
+
+.settings-form input[type="text"],
+.settings-form input[type="password"],
+.settings-form input[type="number"] {
+  width: 100%;
+  padding: 9px 12px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--glass-edge);
+  background: rgba(255, 255, 255, 0.65);
+  color: var(--text);
+  font-family: inherit;
+  font-size: 13px;
+  box-shadow: var(--shadow-inset);
+  transition:
+    border-color 0.15s ease,
+    box-shadow 0.15s ease;
+}
+
+.settings-form input:focus {
+  outline: none;
+  border-color: rgba(0, 113, 227, 0.45);
+  box-shadow:
+    0 0 0 4px var(--accent-soft),
+    var(--shadow-inset);
+}
+
+.settings-form input:read-only {
+  opacity: 0.72;
+  cursor: default;
+}
+
+.settings-form .checkbox-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin-top: 0;
+  margin-bottom: 0;
+  font-size: 12px;
+  line-height: 1.4;
+  color: var(--text-secondary);
+}
+
+.settings-form.compact .checkbox-row {
+  font-size: 11px;
+}
+
+.settings-form .checkbox-row input {
+  margin-top: 2px;
+  accent-color: var(--accent);
+}
+
+.settings-form .note {
+  margin: 12px 0 0;
+  padding: 10px 12px;
+  border-radius: var(--radius-md);
+  font-size: 11px;
+  line-height: 1.45;
+  color: var(--text-secondary);
+  background: var(--accent-soft);
+  border: 1px solid rgba(0, 113, 227, 0.1);
+}
+
+.settings-form .row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.settings-form .row button {
+  padding: 10px 16px;
+  border-radius: var(--radius-md);
+  font-size: 13px;
+}
+
+.settings-form .row button:not(.secondary) {
+  background: linear-gradient(180deg, #3d9bff 0%, var(--accent) 100%);
+  color: #fff;
+  box-shadow:
+    0 4px 14px rgba(0, 113, 227, 0.3),
+    inset 0 1px 0 rgba(255, 255, 255, 0.25);
+}
+
+.settings-form .row button:not(.secondary):hover:not(:disabled) {
+  background: linear-gradient(180deg, #4aa3ff 0%, var(--accent-hover) 100%);
+}
+
+.settings-form .form-status {
+  margin: 0;
+  padding: 10px 12px;
+  border-radius: var(--radius-md);
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.settings-form .form-status.ok {
+  background: rgba(52, 199, 89, 0.12);
+  border: 1px solid rgba(52, 199, 89, 0.25);
+  color: #248a3d;
+}
+
+.settings-form .form-status.err {
+  background: rgba(255, 59, 48, 0.1);
+  border: 1px solid rgba(255, 59, 48, 0.22);
+  color: #c41e14;
+}
+
+.settings-form .form-status:not(.ok):not(.err) {
+  color: var(--text-secondary);
+  background: var(--glass);
+  border: 1px solid var(--glass-edge);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}

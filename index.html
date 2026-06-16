@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy – Markdown Anything</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 720px; margin: 2rem auto; padding: 0 1rem; line-height: 1.5; color: #1a1a1a; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.1rem; margin-top: 1.5rem; }
+    p, ul { margin: 0.75rem 0; }
+    ul { padding-left: 1.25rem; }
+    .meta { color: #555; font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy</h1>
+  <p class="meta"><strong>Markdown Anything</strong> (Chrome extension)</p>
+  <p class="meta">Last updated: June 17, 2026</p>
+
+  <p>
+    This policy describes how the Markdown Anything browser extension ("Extension") handles information when you use it.
+    By using the Extension, you agree to this policy.
+  </p>
+
+  <h2>What the Extension does</h2>
+  <p>
+    The Extension converts the active webpage, screenshots, short videos (YouTube Shorts, TikTok, Instagram Reels,
+    Facebook Reels), and locally uploaded files (PDF, DOCX, TXT, etc.) into AI-ready markdown prompts. Page, image,
+    and video conversions are powered by AI models via
+    <a href="https://openrouter.ai/" rel="noopener noreferrer">OpenRouter</a> using your own API key.
+    File conversions (PDF, DOCX, TXT, MD, CSV) are performed entirely inside your browser and no data is sent to any server.
+  </p>
+
+  <h2>Data we process</h2>
+  <ul>
+    <li><strong>Page content</strong> — Text and structure extracted from the active tab when you use the Page or Image mode, so the AI model can generate a relevant markdown prompt.</li>
+    <li><strong>Screenshots</strong> — A JPEG capture of the visible tab, or an image you right-clicked, sent to OpenRouter when you use Image mode.</li>
+    <li><strong>Video frames</strong> — A small number of JPEG frames (up to 6) sampled from the current video and sent to OpenRouter when you use Video mode.</li>
+    <li><strong>Uploaded files</strong> — Files you drop into the File tab are read and converted locally in your browser. Their content is never uploaded to any server.</li>
+    <li><strong>OpenRouter API key</strong> — If you save a key in Settings, it is stored locally in your browser using Chrome's <code>chrome.storage.local</code> and is never transmitted anywhere other than directly to OpenRouter on your behalf.</li>
+    <li><strong>Settings and last results</strong> — Your preferences (model choice, quality settings, etc.) and the most recent generated output per modality are stored locally in Chrome storage so they persist between popup sessions.</li>
+  </ul>
+
+  <h2>Third parties</h2>
+  <p>
+    When you use Page, Image, or Video mode, the Extension sends the captured content and your API key to
+    <a href="https://openrouter.ai/" rel="noopener noreferrer">OpenRouter</a>'s servers to generate a response.
+    OpenRouter's handling of data is governed by their own terms and privacy policy. We do not control OpenRouter's infrastructure.
+    No other third-party services receive your data.
+  </p>
+
+  <h2>What we do not do</h2>
+  <ul>
+    <li>We do not collect, store, or transmit any data to our own servers — there are none.</li>
+    <li>We do not sell your data.</li>
+    <li>We do not use your data for advertising, analytics, or any purpose unrelated to generating your markdown output.</li>
+    <li>The Extension does not require you to create an account with us.</li>
+  </ul>
+
+  <h2>Permissions</h2>
+  <p>
+    The Extension requests only the permissions required to function:
+  </p>
+  <ul>
+    <li><strong>activeTab / scripting</strong> — To read the current page's content or capture a screenshot when you click Generate.</li>
+    <li><strong>storage</strong> — To save your API key, settings, and last results locally in your browser.</li>
+    <li><strong>contextMenus</strong> — To add a right-click option for converting a page or image directly.</li>
+    <li><strong>Host permissions</strong> (OpenRouter, YouTube, TikTok, Instagram, Facebook, and their CDNs) — To call the OpenRouter API and to read video content on supported short-video platforms.</li>
+  </ul>
+
+  <h2>Children</h2>
+  <p>The Extension is not directed at children under 13, and we do not knowingly collect personal information from children.</p>
+
+  <h2>Changes</h2>
+  <p>We may update this policy. The "Last updated" date at the top will change when we do. Continued use of the Extension after changes constitutes acceptance of the updated policy.</p>
+
+  <h2>Contact</h2>
+  <p>
+    For privacy questions, contact the developer using the email shown on the Chrome Web Store publisher profile for this Extension.
+  </p>
+</body>
+</html>
